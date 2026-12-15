@@ -1,9 +1,9 @@
 {
- "versionCode": 21,
- "versionName": "1.16",
- "apk": "Satir-1.16.apk",
- "sha256": "818a3ad2a40cc173dabe6518d661ddd98e71dbaaa7d9dad431c426666092572d",
- "size": 2722571,
+ "versionCode": 22,
+ "versionName": "1.17",
+ "apk": "Satir-1.17.apk",
+ "sha256": "224ed006500a01b6253b6fccf3175fd8c4a4a10a6398ffb4274d03dc590192ea",
+ "size": 2730824,
  "date": "2026-12-15",
- "notes": "Uygulama içinden güncelleme:\n- Yeni sürüm çıkınca Satır üstte haber verir.\n- Güncelle → İndir ve kur ile kurulur; verilerin korunur.\n- Kurulmadan önce dosyanın Satır'ın kendi imzasını taşıdığı denetlenir.\n- Menüde yeni Güncellemeler bölümü."
+ "notes": "Kâtip: \"Yapay zekâ\" bölümünün yeni adı. Kart menüsünden ⋯ → Podcast hazırla: makaleden ya da seçtiğin kitap bölümlerinden iki sunuculu (Alex ve Maya) İngilizce podcast; altyazısı birebir doğru. Makale ve kitap bölümü için ayrı podcast şablonları (☰ Menü → Kâtip). NotebookLM'e gönderme de aynı yerde."
 }
