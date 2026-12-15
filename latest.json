@@ -1,0 +1,9 @@
+{
+ "versionCode": 21,
+ "versionName": "1.16",
+ "apk": "Satir-1.16.apk",
+ "sha256": "818a3ad2a40cc173dabe6518d661ddd98e71dbaaa7d9dad431c426666092572d",
+ "size": 2722571,
+ "date": "2026-12-15",
+ "notes": "Uygulama içinden güncelleme:\n- Yeni sürüm çıkınca Satır üstte haber verir.\n- Güncelle → İndir ve kur ile kurulur; verilerin korunur.\n- Kurulmadan önce dosyanın Satır'ın kendi imzasını taşıdığı denetlenir.\n- Menüde yeni Güncellemeler bölümü."
+}
