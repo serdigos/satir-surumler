@@ -1,9 +1,9 @@
 {
- "versionCode": 23,
- "versionName": "1.18",
- "apk": "Satir-1.18.apk",
- "sha256": "bce6670357fb1f3cda2b78548386debc95eeffb9184200a942d98eecf56e3761",
- "size": 2730827,
+ "versionCode": 24,
+ "versionName": "1.18.1",
+ "apk": "Satir-1.18.1.apk",
+ "sha256": "1b7970f0ace7769f144440f758bf375b375115923ac5f948d9d0fe48128338ee",
+ "size": 2734923,
  "date": "2026-12-16",
- "notes": "Tam ekran Sayfa ve PDF görünümü: düğmeler dokununca görünür (altta ya da üstte). Özgün PDF üzerinden sesli okuma; sayfa bitince sonrakine kendiliğinden geçer, ekran kapalıyken de sürer. Metin sesi takip eder (Ayarlar'dan kapatılabilir); sayfa görünümünde paragraf altında çeviri. Kelime kartlarında cümlenin çevirisi. Gemini podcast kaldırıldı; NotebookLM'e gönderme duruyor."
+ "notes": "PDF görünümünde okunan paragrafın Türkçesi altta, PDF'in dışında bir kutuda (Ayarlar'dan açılır, 2–8 satır). PDF'te yalnız ana metin okunur: sayfa başlığı, sayfa numarası ve dipnotlar atlanır (Ayarlar'dan ayrı ayrı kapatılabilir)."
 }
