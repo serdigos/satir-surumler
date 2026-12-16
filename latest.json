@@ -1,9 +1,9 @@
 {
- "versionCode": 22,
- "versionName": "1.17",
- "apk": "Satir-1.17.apk",
- "sha256": "224ed006500a01b6253b6fccf3175fd8c4a4a10a6398ffb4274d03dc590192ea",
- "size": 2730824,
- "date": "2026-12-15",
- "notes": "Kâtip: \"Yapay zekâ\" bölümünün yeni adı. Kart menüsünden ⋯ → Podcast hazırla: makaleden ya da seçtiğin kitap bölümlerinden iki sunuculu (Alex ve Maya) İngilizce podcast; altyazısı birebir doğru. Makale ve kitap bölümü için ayrı podcast şablonları (☰ Menü → Kâtip). NotebookLM'e gönderme de aynı yerde."
+ "versionCode": 23,
+ "versionName": "1.18",
+ "apk": "Satir-1.18.apk",
+ "sha256": "bce6670357fb1f3cda2b78548386debc95eeffb9184200a942d98eecf56e3761",
+ "size": 2730827,
+ "date": "2026-12-16",
+ "notes": "Tam ekran Sayfa ve PDF görünümü: düğmeler dokununca görünür (altta ya da üstte). Özgün PDF üzerinden sesli okuma; sayfa bitince sonrakine kendiliğinden geçer, ekran kapalıyken de sürer. Metin sesi takip eder (Ayarlar'dan kapatılabilir); sayfa görünümünde paragraf altında çeviri. Kelime kartlarında cümlenin çevirisi. Gemini podcast kaldırıldı; NotebookLM'e gönderme duruyor."
 }
