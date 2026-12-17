@@ -1,9 +1,9 @@
 {
- "versionCode": 25,
- "versionName": "1.19",
- "apk": "Satir-1.19.apk",
- "sha256": "6c9a279c643171ac635cab83f2bfff4de654f57b0f24851a865a54cf726c5e80",
- "size": 2739019,
- "date": "2026-12-16",
- "notes": "NotebookLM ile podcast hazırla: bölüm ya da sayfa aralığı, yalnız ana metin, kaydettiğin kelimeleri kullanan talimat; gelen ses esere bağlanır."
+ "versionCode": 26,
+ "versionName": "1.20",
+ "apk": "Satir-1.20.apk",
+ "sha256": "563947af6b7372eeb70c63805e92ab5b8f68d87014f8b582058db621291ff42b",
+ "size": 2751367,
+ "date": "2026-12-17",
+ "notes": "Arapça okuma: sağdan sola metin, Arapça sesle okuma, harekeli kelime kartları, isteğe bağlı çeviri, Arapça PDF'ler doğru sırayla. Her dil için ses motoru ve ses seçimi. Menüde yeni sürüm satırı."
 }
