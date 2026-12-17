@@ -1,9 +1,9 @@
 {
- "versionCode": 26,
- "versionName": "1.20",
- "apk": "Satir-1.20.apk",
- "sha256": "563947af6b7372eeb70c63805e92ab5b8f68d87014f8b582058db621291ff42b",
+ "versionCode": 27,
+ "versionName": "1.20.1",
+ "apk": "Satir-1.20.1.apk",
+ "sha256": "8d1bc743d1c086770bf52893659abd6529dcec9319e20dea787be59fc2b3cceb",
  "size": 2751367,
  "date": "2026-12-17",
- "notes": "Arapça okuma: sağdan sola metin, Arapça sesle okuma, harekeli kelime kartları, isteğe bağlı çeviri, Arapça PDF'ler doğru sırayla. Her dil için ses motoru ve ses seçimi. Menüde yeni sürüm satırı."
+ "notes": "Arapça PDF'lerde kelimeler artık yanlış yerden bölünmüyor; harekeler kendi harfinde, keşide ve ayet parantezi sese karışmıyor, bölüm başlıkları içindekilerde. 1.20 ile eklediğin Arapça PDF'i açınca 'Metni yeniden çıkar'a dokun."
 }
