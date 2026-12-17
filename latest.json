@@ -1,9 +1,9 @@
 {
- "versionCode": 27,
- "versionName": "1.20.1",
- "apk": "Satir-1.20.1.apk",
- "sha256": "8d1bc743d1c086770bf52893659abd6529dcec9319e20dea787be59fc2b3cceb",
- "size": 2751367,
+ "versionCode": 28,
+ "versionName": "1.20.2",
+ "apk": "Satir-1.20.2.apk",
+ "sha256": "fda0c8531a8d0c1625fc85316cf5f2b6ac31dfb63cfd7c68e5424964e2dd2bb9",
+ "size": 2755463,
  "date": "2026-12-17",
- "notes": "Arapça PDF'lerde kelimeler artık yanlış yerden bölünmüyor; harekeler kendi harfinde, keşide ve ayet parantezi sese karışmıyor, bölüm başlıkları içindekilerde. 1.20 ile eklediğin Arapça PDF'i açınca 'Metni yeniden çıkar'a dokun."
+ "notes": "Arapça PDF'ler artık farklı programlarla (InDesign, Word/LibreOffice, tarayıcı) hazırlanmış kitaplarda da doğru okunuyor; kaybolan kısa başlıklar ve dipnot kaynakları geri geldi. Arapça kitabını açınca 'Metni yeniden çıkar'a dokun."
 }
