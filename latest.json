@@ -1,9 +1,9 @@
 {
- "versionCode": 28,
- "versionName": "1.20.2",
- "apk": "Satir-1.20.2.apk",
- "sha256": "fda0c8531a8d0c1625fc85316cf5f2b6ac31dfb63cfd7c68e5424964e2dd2bb9",
- "size": 2755463,
- "date": "2026-12-17",
- "notes": "Arapça PDF'ler artık farklı programlarla (InDesign, Word/LibreOffice, tarayıcı) hazırlanmış kitaplarda da doğru okunuyor; kaybolan kısa başlıklar ve dipnot kaynakları geri geldi. Arapça kitabını açınca 'Metni yeniden çıkar'a dokun."
+ "versionCode": 30,
+ "versionName": "1.21",
+ "apk": "Satir-1.21.apk",
+ "sha256": "a64979ab469bf6f96d0f170285ae4a32e28db2b947b3d12bc4de0c48dfe21028",
+ "size": 2763714,
+ "date": "2026-12-20",
+ "notes": "Taranmış Arapça PDF'lerin metni Gemini ile harekeleriyle çıkarılır. Sesli okumada dipnot numaraları ve kaynak parantezleri okunmaz. Arapçada şedde kaybolmaz (السَّلَف). Kelime tekrarında günlük sınır, aşamalar ve 'Artık biliyorum'."
 }
