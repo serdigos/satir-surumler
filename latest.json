@@ -1,9 +1,9 @@
 {
- "versionCode": 32,
- "versionName": "1.22.1",
- "apk": "Satir-1.22.1.apk",
- "sha256": "b41cbfaed1964b5a5769a141303ed9de505e86b1c3dcd2295932baebe9e9b6a6",
- "size": 23141862,
+ "versionCode": 33,
+ "versionName": "1.23",
+ "apk": "Satir-1.23.apk",
+ "sha256": "fbe0dbb0e35dfe745db760e402ee6730d20c2e8a76ea1435381140da1eacff37",
+ "size": 23154212,
  "date": "2026-12-24",
- "notes": "Arapça okunuş düzeltmesi: 'lâ ilâhe illallâh', hâzâ, zâlike gibi kelimelerde uzun a kısalmaz; şeddeli harflerin harekesi düşmez; ayetlerdeki özel işaretler doğru harekeye çevrilir. Okuma ayarlarındaki Arapça Dene düğmesi sese giden metni gösterir."
+ "notes": "Stüdyo sesi: kitabı podcast'lerdeki gibi doğal bir sesle okur (Gemini, kendi anahtarınla; isteğe bağlı). Okuma ayarları → Sesli okuma → Stüdyo sesiyle oku. Üretilen ses telefonda saklanır; kota ya da internet yoksa telefonun sesiyle sürer."
 }
