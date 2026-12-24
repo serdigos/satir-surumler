@@ -1,9 +1,9 @@
 {
- "versionCode": 36,
- "versionName": "1.24.1",
- "apk": "Satir-1.24.1.apk",
- "sha256": "e0da4741f10acae8324fcc719c4e6a1eb12cf244fc461f809170eaa6530e3755",
- "size": 23445599,
+ "versionCode": 37,
+ "versionName": "1.25",
+ "apk": "Satir-1.25.apk",
+ "sha256": "b875973f91ce8df3adf4c6d3c7d60e67f4f13cafc0b27b85bc264193fdff7d5a",
+ "size": 23822592,
  "date": "2026-12-24",
- "notes": "Arapça ses yenilendi: çok daha açık ve doğru okuyor, altı anlatıcı var. Satır sesini daha önce indirdiysen: Okuma ayarları → Sesli okuma → Yeni Arapça sesini indir (18 MB)."
+ "notes": "Arapçada i'rab çok daha doğru: yeni hareke modeli bütün Arapça seslerde çalışır. İndirmek için: Okuma ayarları → Sesli okuma → Arapça hareke modelini indir (90 MB). Anlatıcılar: Yahya, Halid, Abdurrahman, Ayten, Meryem."
 }
