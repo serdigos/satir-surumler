@@ -1,9 +1,9 @@
 {
- "versionCode": 41,
- "versionName": "1.26",
- "apk": "Satir-1.26.apk",
- "sha256": "792032f7cea431c28be87f275a2df26f1f74fc5caff4d60c84f2c0c6aebf63dd",
- "size": 24462013,
+ "versionCode": 42,
+ "versionName": "1.26.1",
+ "apk": "Satir-1.26.1.apk",
+ "sha256": "465eb5d4757e8c8dc23268a11e766c00ca6da737207b8be0b9a07de992048253",
+ "size": 24490923,
  "date": "2026-12-24",
- "notes": "- Üç yeni, daha doğal Arapça ses: Zehra, Ömer, İbrahim. Güncellemeden sonra bir kez ayrıca iner (108 MB).\n- Cim ve duraklar fasih Arapçaya göre okunur.\n- Hareke ve i'rabda sözlük denetimi.\n- Ayarlarda sesin telefonundaki hızı görünür."
+ "notes": "- Doğal Arapça sesler cümleden cümleye çok daha az değişir\n- Paragraf geçişinde çubuklar belirmez, bekleme azalır\n- \"el-\" yutulmaz, cim harfi netleşti\n- Ses üretimi telefonlarda hızlandı (0,4 MB kendiliğinden iner)"
 }
