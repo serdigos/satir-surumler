@@ -1,9 +1,9 @@
 {
- "versionCode": 39,
- "versionName": "1.25.2",
- "apk": "Satir-1.25.2.apk",
- "sha256": "b4630f14bc071dbe3184f66487717e44e3c3438a176bcfa1d85930967d0aa69f",
+ "versionCode": 40,
+ "versionName": "1.25.3",
+ "apk": "Satir-1.25.3.apk",
+ "sha256": "037ca5762d5f1ae38f71bb0046d7df089588e9aed8275d34dbab32c48649c134",
  "size": 23826688,
  "date": "2026-12-24",
- "notes": "- Arapça seslerde kısa hareke ve i'rab daha belirgin (beş anlatıcıda da)\n- Halid ve Ayten yenilendi\n- Ek indirme gerekmez; Arapça sesin ve hareke modelinin kurulu olması yeterli"
+ "notes": "- \"Arapça dene\" örneği harekesiz okunuyordu, düzeltildi.\n- Okuyucuda Arapçayı kimin okuduğunu gösteren satır; eksik parça varsa oradan indirilir.\n- Yeni işlemcilerde hareke modeli açılışta denetlenir.\n- Ek indirme yok."
 }
