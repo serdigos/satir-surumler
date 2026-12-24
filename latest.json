@@ -1,9 +1,9 @@
 {
- "versionCode": 35,
- "versionName": "1.24",
- "apk": "Satir-1.24.apk",
- "sha256": "445ba4b678f270df534fe88c5dba1a4b65ad582dc62d951a18012d6e528482a9",
- "size": 23441436,
+ "versionCode": 36,
+ "versionName": "1.24.1",
+ "apk": "Satir-1.24.1.apk",
+ "sha256": "e0da4741f10acae8324fcc719c4e6a1eb12cf244fc461f809170eaa6530e3755",
+ "size": 23445599,
  "date": "2026-12-24",
- "notes": "Yeni: Satır sesi. Uygulamanın kendi anlatıcısı, internet ve kota istemez. Okuma ayarları → Sesli okuma → Okuma sesi → Satır sesi → indir (155 MB, bir kez). Ayrıca 1,250 ya da 3.5 gibi sayılar artık eksik okunmuyor."
+ "notes": "Arapça ses yenilendi: çok daha açık ve doğru okuyor, altı anlatıcı var. Satır sesini daha önce indirdiysen: Okuma ayarları → Sesli okuma → Yeni Arapça sesini indir (18 MB)."
 }
