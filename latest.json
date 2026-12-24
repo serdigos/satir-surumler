@@ -1,9 +1,9 @@
 {
- "versionCode": 40,
- "versionName": "1.25.3",
- "apk": "Satir-1.25.3.apk",
- "sha256": "037ca5762d5f1ae38f71bb0046d7df089588e9aed8275d34dbab32c48649c134",
- "size": 23826688,
+ "versionCode": 41,
+ "versionName": "1.26",
+ "apk": "Satir-1.26.apk",
+ "sha256": "792032f7cea431c28be87f275a2df26f1f74fc5caff4d60c84f2c0c6aebf63dd",
+ "size": 24462013,
  "date": "2026-12-24",
- "notes": "- \"Arapça dene\" örneği harekesiz okunuyordu, düzeltildi.\n- Okuyucuda Arapçayı kimin okuduğunu gösteren satır; eksik parça varsa oradan indirilir.\n- Yeni işlemcilerde hareke modeli açılışta denetlenir.\n- Ek indirme yok."
+ "notes": "- Üç yeni, daha doğal Arapça ses: Zehra, Ömer, İbrahim. Güncellemeden sonra bir kez ayrıca iner (108 MB).\n- Cim ve duraklar fasih Arapçaya göre okunur.\n- Hareke ve i'rabda sözlük denetimi.\n- Ayarlarda sesin telefonundaki hızı görünür."
 }
