@@ -1,9 +1,9 @@
 {
- "versionCode": 31,
- "versionName": "1.22",
- "apk": "Satir-1.22.apk",
- "sha256": "efc4d283c3e25ee6ad3639d03a36a56a7a09dc524f17a7391adbe7610cf10154",
- "size": 23137766,
+ "versionCode": 32,
+ "versionName": "1.22.1",
+ "apk": "Satir-1.22.1.apk",
+ "sha256": "b41cbfaed1964b5a5769a141303ed9de505e86b1c3dcd2295932baebe9e9b6a6",
+ "size": 23141862,
  "date": "2026-12-24",
- "notes": "Arapça sesli okumada kitabın harekesiz bıraktığı kelimeler telefonda çalışan bir modelle harekelenip okunur; internet gerekmez. Kitabın kendi harekesi, ayetler ve ekrandaki metin değişmez. Okuma ayarlarından kapatılabilir. Uygulama yaklaşık 20 MB büyür."
+ "notes": "Arapça okunuş düzeltmesi: 'lâ ilâhe illallâh', hâzâ, zâlike gibi kelimelerde uzun a kısalmaz; şeddeli harflerin harekesi düşmez; ayetlerdeki özel işaretler doğru harekeye çevrilir. Okuma ayarlarındaki Arapça Dene düğmesi sese giden metni gösterir."
 }
