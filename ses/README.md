@@ -7,3 +7,7 @@ kurulu sürümler bu adresi kullanır.
 
 `arapca-2.1.onnx.gz`: Arapça konuşma modeli, [tiny-voca-arabic v2.1](https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1)
 (Apache-2.0; mimari: n4ze3m/tiny-voca). Dosya değiştirilmedi, yalnız sıkıştırıldı. Lisans metni: `LISANS-arapca.txt`.
+
+`hareke-1.onnx.gz`: Arapça hareke ve i'rab modeli, [Tashkeel-v3](https://huggingface.co/ahmedsamirtarjama/Tashkeel-v3) (Ahmed Samir, Apache-2.0;
+MARBERTv2 üzerine; alınan kopya: gyoom-sa/Tashkeel-v3). Değiştirildi: ONNX'e çevrildi, 4 bite küçültüldü, kullanılmayan sözlük girdileri atıldı.
+Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
