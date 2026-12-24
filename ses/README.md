@@ -15,4 +15,5 @@ Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
 `arapca-ses-1a.bin.gz`, `arapca-ses-1b.bin.gz`: doğal Arapça konuşma modeli, [Pokka Mini](https://huggingface.co/bgub/pokka) (Apache-2.0;
 Kyutai Mimi üzerine, CC BY 4.0). Değiştirildi: yalnız Arapça okumaya yeten kısmı alındı, GitHub'ın dosya sınırı için ikiye bölündü.
 `arapca-ses-1-arm64-v8a.so.gz`: modeli çalıştıran kitaplık; aynı projenin `pokka-core` motorundan (Apache-2.0) Satır için derlendi.
+`arapca-ses-2-arm64-v8a.so.gz`: aynı kitaplığın Satır 1.26.1 ve sonrası için olanı (motora küçük bir yama eklendi: bilinen konuşmanın devamını üretme, telefon işlemcisinde hız).
 Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
