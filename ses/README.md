@@ -11,3 +11,8 @@ kurulu sürümler bu adresi kullanır.
 `hareke-1.onnx.gz`: Arapça hareke ve i'rab modeli, [Tashkeel-v3](https://huggingface.co/ahmedsamirtarjama/Tashkeel-v3) (Ahmed Samir, Apache-2.0;
 MARBERTv2 üzerine; alınan kopya: gyoom-sa/Tashkeel-v3). Değiştirildi: ONNX'e çevrildi, 4 bite küçültüldü, kullanılmayan sözlük girdileri atıldı.
 Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
+
+`arapca-ses-1a.bin.gz`, `arapca-ses-1b.bin.gz`: doğal Arapça konuşma modeli, [Pokka Mini](https://huggingface.co/bgub/pokka) (Apache-2.0;
+Kyutai Mimi üzerine, CC BY 4.0). Değiştirildi: yalnız Arapça okumaya yeten kısmı alındı, GitHub'ın dosya sınırı için ikiye bölündü.
+`arapca-ses-1-arm64-v8a.so.gz`: modeli çalıştıran kitaplık; aynı projenin `pokka-core` motorundan (Apache-2.0) Satır için derlendi.
+Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
