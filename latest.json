@@ -1,9 +1,9 @@
 {
- "versionCode": 30,
- "versionName": "1.21",
- "apk": "Satir-1.21.apk",
- "sha256": "a64979ab469bf6f96d0f170285ae4a32e28db2b947b3d12bc4de0c48dfe21028",
- "size": 2763714,
- "date": "2026-12-20",
- "notes": "Taranmış Arapça PDF'lerin metni Gemini ile harekeleriyle çıkarılır. Sesli okumada dipnot numaraları ve kaynak parantezleri okunmaz. Arapçada şedde kaybolmaz (السَّلَف). Kelime tekrarında günlük sınır, aşamalar ve 'Artık biliyorum'."
+ "versionCode": 31,
+ "versionName": "1.22",
+ "apk": "Satir-1.22.apk",
+ "sha256": "efc4d283c3e25ee6ad3639d03a36a56a7a09dc524f17a7391adbe7610cf10154",
+ "size": 23137766,
+ "date": "2026-12-24",
+ "notes": "Arapça sesli okumada kitabın harekesiz bıraktığı kelimeler telefonda çalışan bir modelle harekelenip okunur; internet gerekmez. Kitabın kendi harekesi, ayetler ve ekrandaki metin değişmez. Okuma ayarlarından kapatılabilir. Uygulama yaklaşık 20 MB büyür."
 }
