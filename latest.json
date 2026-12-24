@@ -1,9 +1,9 @@
 {
- "versionCode": 34,
- "versionName": "1.23.1",
- "apk": "Satir-1.23.1.apk",
- "sha256": "18c4986a1e1e58855836caac0f3df7554fcab39af0aa797d4306309e94818bfe",
- "size": 23154212,
+ "versionCode": 35,
+ "versionName": "1.24",
+ "apk": "Satir-1.24.apk",
+ "sha256": "445ba4b678f270df534fe88c5dba1a4b65ad582dc62d951a18012d6e528482a9",
+ "size": 23441436,
  "date": "2026-12-24",
- "notes": "Arapçada okunuş düzeltmesi: vettehkîm, kâles-selefu gibi kelimelerde okunmayan harf artık sese gitmiyor. Kelimeye dokununca çıkan ses de düzeltildi. Okuma ayarları → Sesli okuma → Arapça → Okunuş yazımı ile iki okunuşu dinleyip seçebilirsin."
+ "notes": "Yeni: Satır sesi. Uygulamanın kendi anlatıcısı, internet ve kota istemez. Okuma ayarları → Sesli okuma → Okuma sesi → Satır sesi → indir (155 MB, bir kez). Ayrıca 1,250 ya da 3.5 gibi sayılar artık eksik okunmuyor."
 }
