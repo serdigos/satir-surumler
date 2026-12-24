@@ -1,9 +1,9 @@
 {
- "versionCode": 42,
- "versionName": "1.26.1",
- "apk": "Satir-1.26.1.apk",
- "sha256": "465eb5d4757e8c8dc23268a11e766c00ca6da737207b8be0b9a07de992048253",
- "size": 24490923,
+ "versionCode": 43,
+ "versionName": "1.27",
+ "apk": "Satir-1.27.apk",
+ "sha256": "8b3293543eb6ffbbfba22b17dd6f1b4f26692eb558f00fd3edc6470689af0b04",
+ "size": 25060726,
  "date": "2026-12-24",
- "notes": "- Doğal Arapça sesler cümleden cümleye çok daha az değişir\n- Paragraf geçişinde çubuklar belirmez, bekleme azalır\n- \"el-\" yutulmaz, cim harfi netleşti\n- Ses üretimi telefonlarda hızlandı (0,4 MB kendiliğinden iner)"
+ "notes": "- Arapça kitaptaki ayetleri gerçek bir hafız tecvidle okur; sonra anlatıcı sürer\n- Hafız seçimi: Okuma ayarları → Ayetleri okuyan (Husarî, Minşâvî, Eyyûb)\n- Ayet ilk okunuşta internetten iner, sonra telefonda kalır"
 }
