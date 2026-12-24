@@ -1,9 +1,9 @@
 {
- "versionCode": 33,
- "versionName": "1.23",
- "apk": "Satir-1.23.apk",
- "sha256": "fbe0dbb0e35dfe745db760e402ee6730d20c2e8a76ea1435381140da1eacff37",
+ "versionCode": 34,
+ "versionName": "1.23.1",
+ "apk": "Satir-1.23.1.apk",
+ "sha256": "18c4986a1e1e58855836caac0f3df7554fcab39af0aa797d4306309e94818bfe",
  "size": 23154212,
  "date": "2026-12-24",
- "notes": "Stüdyo sesi: kitabı podcast'lerdeki gibi doğal bir sesle okur (Gemini, kendi anahtarınla; isteğe bağlı). Okuma ayarları → Sesli okuma → Stüdyo sesiyle oku. Üretilen ses telefonda saklanır; kota ya da internet yoksa telefonun sesiyle sürer."
+ "notes": "Arapçada okunuş düzeltmesi: vettehkîm, kâles-selefu gibi kelimelerde okunmayan harf artık sese gitmiyor. Kelimeye dokununca çıkan ses de düzeltildi. Okuma ayarları → Sesli okuma → Arapça → Okunuş yazımı ile iki okunuşu dinleyip seçebilirsin."
 }
