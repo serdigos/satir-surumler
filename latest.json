@@ -1,9 +1,9 @@
 {
- "versionCode": 56,
- "versionName": "1.35.0",
- "apk": "Satir-1.35.0.apk",
- "sha256": "acdbfbb0255317f8228be93034bebc560748c4b1eeeb1699e0a3c486f2be7422",
- "size": 38807447,
+ "versionCode": 57,
+ "versionName": "1.36.0",
+ "apk": "Satir-1.36.0.apk",
+ "sha256": "54e818b14659c2736a73fb880ad1be9fb39d0ec37244aa595df1ddb75a81a716",
+ "size": 38877446,
  "date": "2026-12-26",
- "notes": "Hafif eğri taranmış sayfalarda kaybolan satırlar artık okunur. Süslü başlıklar kitabın kendi içindekiler listesiyle düzeltilir, besmele her hatla tanınır. Önceden eklenmiş taranmış kitaplar, okudukça kendiliğinden yenilenir."
+ "notes": "Word dosyaları (.docx, .doc, .rtf) eklenip okunur. Taranmış kitabın içindekiler listesi baştan tam görünür, başlığa dokununca doğru sayfaya gidilir. Geri çevrilen sayfalar da hazırlanır. Besmele Zehra, Ömer ve İbrahim'de şeddesi ve uzun a'sıyla okunur."
 }
