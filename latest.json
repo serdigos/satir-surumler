@@ -1,9 +1,9 @@
 {
- "versionCode": 44,
- "versionName": "1.27.1",
- "apk": "Satir-1.27.1.apk",
- "sha256": "10cd2e8acdbf325d35d0375b373caca7056f03c9e63b1e4bc120ec453d52a51b",
- "size": 25060726,
- "date": "2026-12-24",
- "notes": "Cümle sonları kesilmez, Allah ve Resûlullah kalın okunur, okurken telefon daha az yorulur, koyu renkte kart cevapları okunur."
+ "versionCode": 46,
+ "versionName": "1.28.0",
+ "apk": "Satir-1.28.0.apk",
+ "sha256": "8ff330a6bdca98bbac2fecceab9989e5ec53fd1649e56a005ce52198298be247",
+ "size": 38053968,
+ "date": "2026-12-26",
+ "notes": "Arapça rivayetlerde Zührî telaffuzu düzeltildi. İngilizce ve Arapça çevrimdışı okuma, ayet geçişleri, sayı ve dipnot ayarları geliştirildi. Taranmış Arapça PDF’lerde sayfayı cihazda tarayıp düzeltebilirsin."
 }
