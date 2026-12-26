@@ -1,9 +1,9 @@
 {
- "versionCode": 50,
- "versionName": "1.29.1",
- "apk": "Satir-1.29.1.apk",
- "sha256": "b15850e1cce283a85b7c322b694a3a6badd45f357e5bd18754ffef83fadd45c8",
- "size": 39474898,
+ "versionCode": 51,
+ "versionName": "1.30.0",
+ "apk": "Satir-1.30.0.apk",
+ "sha256": "525603bc6876fdd833f6b0259f89537a5e4f9f39cf8e8ba554e25ff597d75aa4",
+ "size": 39483155,
  "date": "2026-12-26",
- "notes": "Taranmış kitap motoru hafifledi: yalnız okuduğun yerin önündeki sayfalar hazırlanır, aralarda dinlenir, telefon ısınınca bekler. Taranmış Arapça PDF eklenince kendiliğinden başlar. Bütün kitabı hazırlamak isteğe bağlı."
+ "notes": "- Süslü (farisî) hatlı başlıklar doğru okunur; okunamayan hat anlamsız kelimeye dönüşmez\n- \"اهـ\" (alıntı bitti) işareti seslendirilmez\n- Anlatıcı daha çabuk başlar; sayfa açılınca ses önceden hazırlanır (ayarı var)\n- Anlatıcıların sesi yükseltildi; ayarda Normal, Yüksek, En yüksek\n- Halid ve Ayten kaldırıldı"
 }
