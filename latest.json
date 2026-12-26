@@ -1,9 +1,9 @@
 {
- "versionCode": 49,
- "versionName": "1.29.0",
- "apk": "Satir-1.29.0.apk",
- "sha256": "26ddd9f396ddf1149989c0d210d7e1a3cdb446cf24f9e863c8a9c4459956fcee",
- "size": 39470802,
+ "versionCode": 50,
+ "versionName": "1.29.1",
+ "apk": "Satir-1.29.1.apk",
+ "sha256": "b15850e1cce283a85b7c322b694a3a6badd45f357e5bd18754ffef83fadd45c8",
+ "size": 39474898,
  "date": "2026-12-26",
- "notes": "Taranmış Arapça kitaplar için yeni okuma motoru: bütün kitap telefonda, internetsiz ve kendiliğinden metne çevrilir. Harekeler, başlıklar ve dipnotlar ayrılır; okunan sayfa hemen dinlenebilir, kalanı arkada sürer. Güvenle okunamayan sayfa (el yazısı, resim) boş bırakılır."
+ "notes": "Taranmış kitap motoru hafifledi: yalnız okuduğun yerin önündeki sayfalar hazırlanır, aralarda dinlenir, telefon ısınınca bekler. Taranmış Arapça PDF eklenince kendiliğinden başlar. Bütün kitabı hazırlamak isteğe bağlı."
 }
