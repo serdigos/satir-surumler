@@ -1,9 +1,9 @@
 {
- "versionCode": 55,
- "versionName": "1.34.0",
- "apk": "Satir-1.34.0.apk",
- "sha256": "525587675a8873f71e6eec800e2b00c21167f00d389e100108d1207d686be833",
- "size": 38786901,
+ "versionCode": 56,
+ "versionName": "1.35.0",
+ "apk": "Satir-1.35.0.apk",
+ "sha256": "acdbfbb0255317f8228be93034bebc560748c4b1eeeb1699e0a3c486f2be7422",
+ "size": 38807447,
  "date": "2026-12-26",
- "notes": "Besmele işareti, süslü yazılar ve başlıklarda çevrimdışı tanıma iyileştirildi. Arapça fiillerde eksik hareke ve son hemze için ek denetim getirildi. Tanınamayan başlıklar için düzeltme uyarısı eklendi."
+ "notes": "Hafif eğri taranmış sayfalarda kaybolan satırlar artık okunur. Süslü başlıklar kitabın kendi içindekiler listesiyle düzeltilir, besmele her hatla tanınır. Önceden eklenmiş taranmış kitaplar, okudukça kendiliğinden yenilenir."
 }
