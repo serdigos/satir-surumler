@@ -1,9 +1,9 @@
 {
- "versionCode": 48,
- "versionName": "1.28.2",
- "apk": "Satir-1.28.2.apk",
- "sha256": "ad86f5a146f939337e430a6f64958289a8fd662aebbc52c269c1a0cafbd3f81c",
- "size": 38062223,
+ "versionCode": 49,
+ "versionName": "1.29.0",
+ "apk": "Satir-1.29.0.apk",
+ "sha256": "26ddd9f396ddf1149989c0d210d7e1a3cdb446cf24f9e863c8a9c4459956fcee",
+ "size": 39470802,
  "date": "2026-12-26",
- "notes": "Anlamsız okumaya karşı ek güvence: yalnız bazı sayfaları bozuk PDF'lerde o sayfalar boş bırakılır ve sayfa resminden taranabilir. Önceden eklenmiş bozuk kitap açılınca söylenir ve seslendirilmez. Bozuk İngilizce ve Türkçe PDF'ler de yakalanır."
+ "notes": "Taranmış Arapça kitaplar için yeni okuma motoru: bütün kitap telefonda, internetsiz ve kendiliğinden metne çevrilir. Harekeler, başlıklar ve dipnotlar ayrılır; okunan sayfa hemen dinlenebilir, kalanı arkada sürer. Güvenle okunamayan sayfa (el yazısı, resim) boş bırakılır."
 }
