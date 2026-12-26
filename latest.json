@@ -1,9 +1,9 @@
 {
- "versionCode": 46,
- "versionName": "1.28.0",
- "apk": "Satir-1.28.0.apk",
- "sha256": "8ff330a6bdca98bbac2fecceab9989e5ec53fd1649e56a005ce52198298be247",
- "size": 38053968,
+ "versionCode": 47,
+ "versionName": "1.28.1",
+ "apk": "Satir-1.28.1.apk",
+ "sha256": "de594294e0989be9c51c6f6cb1f300b22d8c9b7fd795bd135504f885b85c064c",
+ "size": 38058127,
  "date": "2026-12-26",
- "notes": "Arapça rivayetlerde Zührî telaffuzu düzeltildi. İngilizce ve Arapça çevrimdışı okuma, ayet geçişleri, sayı ve dipnot ayarları geliştirildi. Taranmış Arapça PDF’lerde sayfayı cihazda tarayıp düzeltebilirsin."
+ "notes": "Anlamsız kelimelerle okunan Arapça PDF'ler düzeldi: içindeki harf bilgisi bozuk kitaplar artık doğru okunuyor. Kitabı açınca çıkan \"PDF metnini iyileştir\" önerisini onayla. Onarılamayan PDF'ler eklenmeden önce uyarılır."
 }
