@@ -1,9 +1,9 @@
 {
- "versionCode": 47,
- "versionName": "1.28.1",
- "apk": "Satir-1.28.1.apk",
- "sha256": "de594294e0989be9c51c6f6cb1f300b22d8c9b7fd795bd135504f885b85c064c",
- "size": 38058127,
+ "versionCode": 48,
+ "versionName": "1.28.2",
+ "apk": "Satir-1.28.2.apk",
+ "sha256": "ad86f5a146f939337e430a6f64958289a8fd662aebbc52c269c1a0cafbd3f81c",
+ "size": 38062223,
  "date": "2026-12-26",
- "notes": "Anlamsız kelimelerle okunan Arapça PDF'ler düzeldi: içindeki harf bilgisi bozuk kitaplar artık doğru okunuyor. Kitabı açınca çıkan \"PDF metnini iyileştir\" önerisini onayla. Onarılamayan PDF'ler eklenmeden önce uyarılır."
+ "notes": "Anlamsız okumaya karşı ek güvence: yalnız bazı sayfaları bozuk PDF'lerde o sayfalar boş bırakılır ve sayfa resminden taranabilir. Önceden eklenmiş bozuk kitap açılınca söylenir ve seslendirilmez. Bozuk İngilizce ve Türkçe PDF'ler de yakalanır."
 }
