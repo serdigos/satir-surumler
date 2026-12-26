@@ -1,9 +1,9 @@
 {
- "versionCode": 51,
- "versionName": "1.30.0",
- "apk": "Satir-1.30.0.apk",
- "sha256": "525603bc6876fdd833f6b0259f89537a5e4f9f39cf8e8ba554e25ff597d75aa4",
- "size": 39483155,
+ "versionCode": 52,
+ "versionName": "1.31.0",
+ "apk": "Satir-1.31.0.apk",
+ "sha256": "67746334aed2434741113dfcba83b5dfef8a62e555a114cc36f8b71067aabc8b",
+ "size": 39487251,
  "date": "2026-12-26",
- "notes": "- Süslü (farisî) hatlı başlıklar doğru okunur; okunamayan hat anlamsız kelimeye dönüşmez\n- \"اهـ\" (alıntı bitti) işareti seslendirilmez\n- Anlatıcı daha çabuk başlar; sayfa açılınca ses önceden hazırlanır (ayarı var)\n- Anlatıcıların sesi yükseltildi; ayarda Normal, Yüksek, En yüksek\n- Halid ve Ayten kaldırıldı"
+ "notes": "- İçinde hazır (hatalı) yazı bulunan taranmış kitaplarda süslü başlıklar sayfa resminden okunur\n- Kitap menüsünde (⋯) yeni düğme: Sayfa resminden oku\n- Kufi başlıklar daha doğru okunur\n- Endülüsî (Mağribî) yazıda fâ ve kaf doğru ayrılır"
 }
