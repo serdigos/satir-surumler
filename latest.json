@@ -1,9 +1,9 @@
 {
- "versionCode": 53,
- "versionName": "1.32.0",
- "apk": "Satir-1.32.0.apk",
- "sha256": "38e3b6fc9688e0dccd6666b23432d8f86167ff446fa296d538b24761457b6b2f",
+ "versionCode": 54,
+ "versionName": "1.33.0",
+ "apk": "Satir-1.33.0.apk",
+ "sha256": "7b239d315e24bd60ad0107bb3e84a773b461bd9439da142fdceac4e93913e724",
  "size": 38778709,
  "date": "2026-12-26",
- "notes": "Süslü (farisî, kufi) başlıklar daha doğru okunur. Memlük mushafı ve Mağribî yazma sayfaları okunabilir. Yapışık satırlar ayrılır. Okunamamış eski başlık ve sayfalar kendiliğinden yeniden okunur."
+ "notes": "Ayet işaretleri içinde doğrulanamayan metin sesli okumada atlanır ve uyarı gösterilir. Yeniden tarama ayrı kopyada yapılır. Sayfa bekleme, elle düzeltme, dipnotlar, bozuk PDF algılama ve ısınma koruması iyileştirildi."
 }
