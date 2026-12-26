@@ -1,9 +1,9 @@
 {
- "versionCode": 57,
- "versionName": "1.36.0",
- "apk": "Satir-1.36.0.apk",
- "sha256": "54e818b14659c2736a73fb880ad1be9fb39d0ec37244aa595df1ddb75a81a716",
- "size": 38877446,
+ "versionCode": 58,
+ "versionName": "1.36.1",
+ "apk": "Satir-1.36.1.apk",
+ "sha256": "981c240af99b30ee01f4e276a65622daf29d766af597273207aa2fa29fef5bd8",
+ "size": 38881542,
  "date": "2026-12-26",
- "notes": "Word dosyaları (.docx, .doc, .rtf) eklenip okunur. Taranmış kitabın içindekiler listesi baştan tam görünür, başlığa dokununca doğru sayfaya gidilir. Geri çevrilen sayfalar da hazırlanır. Besmele Zehra, Ömer ve İbrahim'de şeddesi ve uzun a'sıyla okunur."
+ "notes": "Besmelede Allâh, Rahmân ve Rahîm uzatmaları tam okunur; ileri çevirince öndeki sayfalar hazırlanır."
 }
