@@ -1,9 +1,9 @@
 {
- "versionCode": 61,
- "versionName": "1.37.0",
- "apk": "Satir-1.37.0.apk",
- "sha256": "03f35c0654ea50513ad7156bd4af3da62e783f89d9ea552b074d4f1d354bba32",
- "size": 38992597,
+ "versionCode": 62,
+ "versionName": "1.37.1",
+ "apk": "Satir-1.37.1.apk",
+ "sha256": "2a50912811574c0e06d7b6905dfd7242e62855ad6bd3f3327e345cb599dee5b1",
+ "size": 39005191,
  "date": "2026-12-27",
- "notes": "İki yeni Arapça anlatıcı: Yusuf (Arap okuyucu) ve Ayşe (kadın). Ayarlar > Arapça anlatıcı."
+ "notes": "Yusuf'ta araya giren kadın sesi, Ayşe'de yarım kalan cümleler ve kesintiler düzeltildi. İki sese sıcak okuyuş eklendi."
 }
