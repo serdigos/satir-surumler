@@ -1,9 +1,9 @@
 {
- "versionCode": 64,
- "versionName": "1.37.3",
- "apk": "Satir-1.37.3.apk",
- "sha256": "208af894a5d4c0f8e8167f28a07408d68269b4329e4709ee790fa3b810984de0",
- "size": 39017479,
+ "versionCode": 65,
+ "versionName": "1.38.0",
+ "apk": "Satir-1.38.0.apk",
+ "sha256": "24138cc98ba26643568bceafa27dd95035118df8f720f3d6fe033f534515ed41",
+ "size": 39021637,
  "date": "2026-12-27",
- "notes": "Doğal Arapça seslerin bazı cümlelerin sonuna anlamsız sözler eklemesi düzeltildi."
+ "notes": "- Yedekleme onarıldı: tek bozuk kayıt artık yedeğin tamamını geçersiz saymaz.\n- Klasörler, bilinen kelimeler ve bildirim ayarları geri yüklemede kaybolmaz.\n- Büyük kütüphaneyi yedeklemek belleği doldurmaz.\n- Geri yüklemeden önce yedeğin içinde ne olduğu gösterilir."
 }
