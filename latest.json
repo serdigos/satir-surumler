@@ -1,9 +1,9 @@
 {
- "versionCode": 67,
- "versionName": "1.39.0",
- "apk": "Satir-1.39.0.apk",
- "sha256": "70e3a8e58a89303e4eff1f6d6ed5db2a494d5f52cc8dd5124bfbe967ecd4c698",
- "size": 38992659,
+ "versionCode": 68,
+ "versionName": "1.40.0",
+ "apk": "Satir-1.40.0.apk",
+ "sha256": "be77597d4e1633ab90cf8548d5ab5f34b6810788dbde8510be35f8bdeff34135",
+ "size": 38996755,
  "date": "2026-12-27",
- "notes": "- Kelime kartlarında İngilizce ve Arapça sekmeleri: eklenen kelime kendiliğinden kendi diline gider.\n- Günlük sınır, tekrar ve alıştırmalar her dilde ayrı.\n- Arapça kelimeyi yazma alıştırması düzeltildi."
+ "notes": "- Yedekten geri yükleme çok daha hızlı: telefonda zaten duran PDF ve sesler yeniden kopyalanmaz.\n- Geri yüklerken yüzde gösterilir."
 }
