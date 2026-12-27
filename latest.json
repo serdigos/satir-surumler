@@ -1,9 +1,9 @@
 {
- "versionCode": 68,
- "versionName": "1.40.0",
- "apk": "Satir-1.40.0.apk",
- "sha256": "be77597d4e1633ab90cf8548d5ab5f34b6810788dbde8510be35f8bdeff34135",
- "size": 38996755,
+ "versionCode": 69,
+ "versionName": "1.41.0",
+ "apk": "Satir-1.41.0.apk",
+ "sha256": "5d88b0b4f6e68a815388652c86996cf0cd665f4ad2262585872447f2dd40ea92",
+ "size": 40729638,
  "date": "2026-12-27",
- "notes": "- Yedekten geri yükleme çok daha hızlı: telefonda zaten duran PDF ve sesler yeniden kopyalanmaz.\n- Geri yüklerken yüzde gösterilir."
+ "notes": "- Yeni Arapça sözlük: kelimeye dokununca harekeli maddesi, kökü ve cümleye uyan Türkçe anlamı internetsiz gelir.\n- Aynı yazılan kelimeler (ilim, bayrak, bilmek) artık ayrı kart olur.\n- Ayrıntı'da başka bir anlama dokunursan karta o yazılır."
 }
