@@ -1,9 +1,9 @@
 {
- "versionCode": 62,
- "versionName": "1.37.1",
- "apk": "Satir-1.37.1.apk",
- "sha256": "2a50912811574c0e06d7b6905dfd7242e62855ad6bd3f3327e345cb599dee5b1",
- "size": 39005191,
+ "versionCode": 63,
+ "versionName": "1.37.2",
+ "apk": "Satir-1.37.2.apk",
+ "sha256": "38b2269373926919cbaf783ce9c33211b016aa452482bb3f33fbcb565ba027d5",
+ "size": 39017479,
  "date": "2026-12-27",
- "notes": "Yusuf'ta araya giren kadın sesi, Ayşe'de yarım kalan cümleler ve kesintiler düzeltildi. İki sese sıcak okuyuş eklendi."
+ "notes": "Yusuf'ta tek tek hecelerin incelip, özellikle hızlı çalarken başka bir ses gibi duyulması düzeltildi."
 }
