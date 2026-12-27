@@ -1,9 +1,9 @@
 {
- "versionCode": 66,
- "versionName": "1.38.1",
- "apk": "Satir-1.38.1.apk",
- "sha256": "860f9399c8087f990b04b26ec2c997ede591149cc7bf0d15c043d4c757f19326",
+ "versionCode": 67,
+ "versionName": "1.39.0",
+ "apk": "Satir-1.39.0.apk",
+ "sha256": "70e3a8e58a89303e4eff1f6d6ed5db2a494d5f52cc8dd5124bfbe967ecd4c698",
  "size": 38992659,
  "date": "2026-12-27",
- "notes": "Yusuf ve Ayşe kalıcı oldu, denemelik sıcak okuyuşlar kaldırıldı. Arapça doğal seslerde yinelenen kelimede yer atlama ve uzun suskunluklar düzeltildi."
+ "notes": "- Kelime kartlarında İngilizce ve Arapça sekmeleri: eklenen kelime kendiliğinden kendi diline gider.\n- Günlük sınır, tekrar ve alıştırmalar her dilde ayrı.\n- Arapça kelimeyi yazma alıştırması düzeltildi."
 }
