@@ -1,9 +1,9 @@
 {
- "versionCode": 63,
- "versionName": "1.37.2",
- "apk": "Satir-1.37.2.apk",
- "sha256": "38b2269373926919cbaf783ce9c33211b016aa452482bb3f33fbcb565ba027d5",
+ "versionCode": 64,
+ "versionName": "1.37.3",
+ "apk": "Satir-1.37.3.apk",
+ "sha256": "208af894a5d4c0f8e8167f28a07408d68269b4329e4709ee790fa3b810984de0",
  "size": 39017479,
  "date": "2026-12-27",
- "notes": "Yusuf'ta tek tek hecelerin incelip, özellikle hızlı çalarken başka bir ses gibi duyulması düzeltildi."
+ "notes": "Doğal Arapça seslerin bazı cümlelerin sonuna anlamsız sözler eklemesi düzeltildi."
 }
