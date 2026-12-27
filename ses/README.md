@@ -16,5 +16,6 @@ Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
 Kyutai Mimi üzerine, CC BY 4.0). Değiştirildi: yalnız Arapça okumaya yeten kısmı alındı, GitHub'ın dosya sınırı için ikiye bölündü.
 `arapca-ses-1-arm64-v8a.so.gz`: modeli çalıştıran kitaplık; aynı projenin `pokka-core` motorundan (Apache-2.0) Satır için derlendi.
 `arapca-ses-2-arm64-v8a.so.gz`: aynı kitaplığın Satır 1.26.1 ve 1.27 için olanı (motora küçük bir yama eklendi: bilinen konuşmanın devamını üretme, telefon işlemcisinde hız).
-`arapca-ses-3-arm64-v8a.so.gz`: Satır 1.27.1 ve sonrası için olanı (cümle sonu kesilmez, hazır ses boldayken işlemciyi yormadan çalışır).
+`arapca-ses-3-arm64-v8a.so.gz`: Satır 1.27.1 – 1.37.0 için olanı (cümle sonu kesilmez, hazır ses boldayken işlemciyi yormadan çalışır).
+`arapca-ses-4-arm64-v8a.so.gz`: Satır 1.37.1 ve sonrası için olanı (ses cümle ortasında başka sese kayınca geri dönüp yeniden okur, cümle bitmeden durmaz).
 Lisans metni: `LISANS-arapca.txt` (Apache-2.0).
