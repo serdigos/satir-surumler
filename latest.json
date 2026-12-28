@@ -1,9 +1,9 @@
 {
- "versionCode": 72,
- "versionName": "1.42.1",
- "apk": "Satir-1.42.1.apk",
- "sha256": "e74ba2476efb9f619aa1416e1a8bd1e5149820ded9e15e71daf411cdd9eb14f2",
- "size": 40815890,
+ "versionCode": 73,
+ "versionName": "1.43.0",
+ "apk": "Satir-1.43.0.apk",
+ "sha256": "6931bf116c1ccd87d0dc4c676290a91ac80191d6167a5b86661ac16feaa0c7c5",
+ "size": 40824146,
  "date": "2026-12-28",
- "notes": "- Arapça sözlük: 6.800 kadar anlam elle yazıldı, 1.000 kadar eksik ad ve terim eklendi\n- Kelime, komşularına ve sayfanın konusuna bakılarak çözülüyor\n- Hoparlör kelimeyi cümledeki okunuşuyla söylüyor\n- Yeni: Kâtip ayarlarından açılırsa cümledeki anlamı Kâtip seçiyor (internet ister)"
+ "notes": "- Telaffuz sözlüğüm: yanlış okunan bir kelime için \"şöyle oku\" ya da \"atla\" de\n- Menüden, Okuma ayarlarından ya da kelimenin ayrıntısındaki \"Okunuşu düzelt\" düğmesinden açılır\n- İngilizce ve Arapçada, bütün seslerde geçerli; ayetlere dokunmaz, yedeğe girer"
 }
