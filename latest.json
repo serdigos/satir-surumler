@@ -1,9 +1,9 @@
 {
- "versionCode": 71,
- "versionName": "1.42.0",
- "apk": "Satir-1.42.0.apk",
- "sha256": "2871c1ccfc2833312165c2d91e77b1d02ceed5a3eca6c8d2b5f11dce3794afa5",
- "size": 40754450,
- "date": "2026-12-27",
- "notes": "Zehra, Ömer ve İbrahim gerçek Arap okuyucuların kaydından yeniden kuruldu; Zehra 2 eklendi, besmeleler yenilendi."
+ "versionCode": 72,
+ "versionName": "1.42.1",
+ "apk": "Satir-1.42.1.apk",
+ "sha256": "e74ba2476efb9f619aa1416e1a8bd1e5149820ded9e15e71daf411cdd9eb14f2",
+ "size": 40815890,
+ "date": "2026-12-28",
+ "notes": "- Arapça sözlük: 6.800 kadar anlam elle yazıldı, 1.000 kadar eksik ad ve terim eklendi\n- Kelime, komşularına ve sayfanın konusuna bakılarak çözülüyor\n- Hoparlör kelimeyi cümledeki okunuşuyla söylüyor\n- Yeni: Kâtip ayarlarından açılırsa cümledeki anlamı Kâtip seçiyor (internet ister)"
 }
