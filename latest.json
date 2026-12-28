@@ -1,9 +1,9 @@
 {
- "versionCode": 79,
- "versionName": "1.49.0",
- "apk": "Satir-1.49.0.apk",
- "sha256": "235f6dd99d738dfe716e836464de31fbdef2a6c59cace016726553e12b919da8",
- "size": 65744974,
+ "versionCode": 80,
+ "versionName": "1.50.0",
+ "apk": "Satir-1.50.0.apk",
+ "sha256": "0a015b2ef34ac9944690427d9e28e14c6397ec70c535b03b666820b33e1a6bba",
+ "size": 65707874,
  "date": "2026-12-28",
- "notes": "- İngilizce sözlük yenilendi: anlam cümleye göre seçilir, internet gerekmez. Öbekler ve kişi adları tanınır, aynı yazılan kelimeler ayrı kart olur.\n- Arapça sözlük: seyrek kelimelerin çevirileri yenilendi, cümleye göre anlam seçimi düzeltildi.\n- Uygulama 25 MB büyüdü: İngilizce anlamı seçen model içinde."
+ "notes": "- Arapça kelimede şedde: مكّن artık \"mekkene\" okunur; şeddeli harf daha dolgun, kitabın yazdığı şedde kaybolmaz.\n- Dokunulan kelimenin son harekesi okunur: \"beyn\" değil \"beyne\".\n- قد, قل, قال gibi kısa kelimelerde sesin hiç çıkmaması giderildi.\n- Zehra 2 kaldırıldı; seçiliyse Zehra okur."
 }
