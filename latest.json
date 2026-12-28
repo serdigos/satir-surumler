@@ -1,9 +1,9 @@
 {
- "versionCode": 74,
- "versionName": "1.44.0",
- "apk": "Satir-1.44.0.apk",
- "sha256": "93ef5a8e9558f1ee13df096e86185dab2525b73f7aedca8ec30f4a6935bc67b8",
- "size": 40832402,
+ "versionCode": 75,
+ "versionName": "1.45.0",
+ "apk": "Satir-1.45.0.apk",
+ "sha256": "8c87b4c9c13b00d05161c78b2707e80c65582a6b2eab9c0d34f3367f6b2c3975",
+ "size": 40840655,
  "date": "2026-12-28",
- "notes": "- Podcast'e hazır altyazı: SRT ya da VTT dosyası ekle, okuyarak dinle; internet ve anahtar gerekmez\n- Altyazı cümlelere ayrılır ve sese oturtulur; erken ya da geç kalıyorsa zamanı kaydırılır\n- Podcast metni SRT dosyası olarak dışarı verilir"
+ "notes": "- Taranmış Arapça kitapta kuşkulu satırlar: yanlış okunmuş olabilecek satırlar kitaptaki resmiyle yan yana gösterilir\n- Doğruysa geç, yanlışsa yerinde düzelt; bazı kelimelerde öneri çıkar\n- Yeri: okuyucuda Ayarlar ya da kütüphanede ⋯ menüsü, \"Kuşkulu satırları denetle\""
 }
