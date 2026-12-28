@@ -1,9 +1,9 @@
 {
- "versionCode": 75,
- "versionName": "1.45.0",
- "apk": "Satir-1.45.0.apk",
- "sha256": "8c87b4c9c13b00d05161c78b2707e80c65582a6b2eab9c0d34f3367f6b2c3975",
- "size": 40840655,
+ "versionCode": 76,
+ "versionName": "1.46.0",
+ "apk": "Satir-1.46.0.apk",
+ "sha256": "f12ebc2b6ced9ac007cb300f14f22ac7fc49a4e7937797e0580616637d3edbf1",
+ "size": 40853065,
  "date": "2026-12-28",
- "notes": "- Taranmış Arapça kitapta kuşkulu satırlar: yanlış okunmuş olabilecek satırlar kitaptaki resmiyle yan yana gösterilir\n- Doğruysa geç, yanlışsa yerinde düzelt; bazı kelimelerde öneri çıkar\n- Yeri: okuyucuda Ayarlar ya da kütüphanede ⋯ menüsü, \"Kuşkulu satırları denetle\""
+ "notes": "- Alıntı ve not: okurken bir kelimeye dokunup \"Alıntıla\" deyince cümle notunla birlikte saklanır, metinde renkli durur.\n- Alıntılarım: menüden hepsini gör, ara, kitapta aç, metin olarak ver.\n- Anki'ye aktar: kelime kartların ve alıntıların tek dosyada Anki'ye geçer."
 }
