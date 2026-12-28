@@ -1,9 +1,9 @@
 {
- "versionCode": 78,
- "versionName": "1.48.0",
- "apk": "Satir-1.48.0.apk",
- "sha256": "e949591b82a8a049b183b0c81b8e76c21373a41857ccb8e071c637d641e10772",
- "size": 40869508,
+ "versionCode": 79,
+ "versionName": "1.49.0",
+ "apk": "Satir-1.49.0.apk",
+ "sha256": "235f6dd99d738dfe716e836464de31fbdef2a6c59cace016726553e12b919da8",
+ "size": 65744974,
  "date": "2026-12-28",
- "notes": "- Anlama soruları: okurken \"Anladım mı?\"ya basınca az önce okuduğun yerden sorular gelir. Gemini anahtarın varsa anlam sorulur, yoksa telefonda hazırlanan sorular.\n- Soru ayarlarından okurken kendiliğinden sormasını açabilirsin.\n- Eserin menüsünde sonuçların ve yanlışlarını yeniden sorma."
+ "notes": "- İngilizce sözlük yenilendi: anlam cümleye göre seçilir, internet gerekmez. Öbekler ve kişi adları tanınır, aynı yazılan kelimeler ayrı kart olur.\n- Arapça sözlük: seyrek kelimelerin çevirileri yenilendi, cümleye göre anlam seçimi düzeltildi.\n- Uygulama 25 MB büyüdü: İngilizce anlamı seçen model içinde."
 }
