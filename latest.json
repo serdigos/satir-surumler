@@ -1,9 +1,9 @@
 {
- "versionCode": 73,
- "versionName": "1.43.0",
- "apk": "Satir-1.43.0.apk",
- "sha256": "6931bf116c1ccd87d0dc4c676290a91ac80191d6167a5b86661ac16feaa0c7c5",
- "size": 40824146,
+ "versionCode": 74,
+ "versionName": "1.44.0",
+ "apk": "Satir-1.44.0.apk",
+ "sha256": "93ef5a8e9558f1ee13df096e86185dab2525b73f7aedca8ec30f4a6935bc67b8",
+ "size": 40832402,
  "date": "2026-12-28",
- "notes": "- Telaffuz sözlüğüm: yanlış okunan bir kelime için \"şöyle oku\" ya da \"atla\" de\n- Menüden, Okuma ayarlarından ya da kelimenin ayrıntısındaki \"Okunuşu düzelt\" düğmesinden açılır\n- İngilizce ve Arapçada, bütün seslerde geçerli; ayetlere dokunmaz, yedeğe girer"
+ "notes": "- Podcast'e hazır altyazı: SRT ya da VTT dosyası ekle, okuyarak dinle; internet ve anahtar gerekmez\n- Altyazı cümlelere ayrılır ve sese oturtulur; erken ya da geç kalıyorsa zamanı kaydırılır\n- Podcast metni SRT dosyası olarak dışarı verilir"
 }
