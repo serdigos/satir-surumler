@@ -1,9 +1,9 @@
 {
- "versionCode": 83,
- "versionName": "1.53.0",
- "apk": "Satir-1.53.0.apk",
- "sha256": "f8aa64f68bff1a6da919fa46dbffa0aac6c49f52b7883cf08aad77b03b0a449f",
+ "versionCode": 84,
+ "versionName": "1.53.1",
+ "apk": "Satir-1.53.1.apk",
+ "sha256": "bc4b8258c44c3f69ad3ba426e9580af8effa8a5593db22ef01050ed9b68e5373",
  "size": 66408290,
  "date": "2026-12-29",
- "notes": "- Aynı adlı podcast'lerin altyazısı karışmaz, yarıda kalan altyazı kaybolmaz\n- Ayar kaydı bozulsa ya da depolama dolsa da uygulama ve kitaplar açılır\n- Bildirimden verdiğin kart yanıtları kaybolmaz\n- Kitap eklenirken pencereyi kapatsan da ekleme sürer\n- Dar ekranda pencereler taşmaz"
+ "notes": "- Arapça sözlük: \"فصل الشتاء\" gibi mevsim adlarında \"mevsim\", kitapta \"bölüm\" gösterilir\n- Aynı nedenden yanlış çıkan başka kalıplar da düzeldi (جمادى الآخرة, العهد القديم, ملك اليمين …)"
 }
