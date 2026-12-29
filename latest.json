@@ -1,9 +1,9 @@
 {
- "versionCode": 87,
- "versionName": "1.56.0",
- "apk": "Satir-1.56.0.apk",
- "sha256": "0fa30845a7d5c40a8c3260218b0f1c0633ee4770d89159d5bb560486bb0da52b",
- "size": 67092322,
+ "versionCode": 88,
+ "versionName": "1.57.0",
+ "apk": "Satir-1.57.0.apk",
+ "sha256": "8cee3a1d60db0a4860d1582b5adcae067b4aec33bf9c2175b90344a6598ef7b6",
+ "size": 67235682,
  "date": "2026-12-29",
- "notes": "- Arapça sözlüğe yaklaşık 16.400 yabancı ad (kişi, yer, kuruluş) ve 1.200 yeni terim eklendi.\n- Yabancı adlar artık Arapça bir kelime sanılmıyor: ويلسون Wilson, هيلين Helen.\n- \"بشكل عام\" genel, \"المال\" para gibi sık yanlışlar düzeltildi.\n- Aynı anlam baloncukta iki kez görünmüyor."
+ "notes": "- Arapça sözlüğe 7.700 yeni madde: kimya, ilaç, biyoloji ve tıp terimleri, farklı yazımlarıyla.\n- Fen metinlerinde yanlış seçilen anlamlar düzeltildi: السني (dişle ilgili), العضوية (organik), ألفا (alfa), وصفة طبية (reçete)."
 }
