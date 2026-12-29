@@ -1,9 +1,9 @@
 {
- "versionCode": 88,
- "versionName": "1.57.0",
- "apk": "Satir-1.57.0.apk",
- "sha256": "8cee3a1d60db0a4860d1582b5adcae067b4aec33bf9c2175b90344a6598ef7b6",
- "size": 67235682,
+ "versionCode": 89,
+ "versionName": "1.58.0",
+ "apk": "Satir-1.58.0.apk",
+ "sha256": "63a7b7713cdd0df1af5fe7a6ef871301f6279cd0b2e90ab13c6a619991d8df0b",
+ "size": 67264354,
  "date": "2026-12-29",
- "notes": "- Arapça sözlüğe 7.700 yeni madde: kimya, ilaç, biyoloji ve tıp terimleri, farklı yazımlarıyla.\n- Fen metinlerinde yanlış seçilen anlamlar düzeltildi: السني (dişle ilgili), العضوية (organik), ألفا (alfa), وصفة طبية (reçete)."
+ "notes": "Arapça sözlükte medya, çevre, kimya ve felsefeden 1.400 yeni kelime. Çoğul, nispet ve olumsuz biçimler daha iyi tanınıyor; bazı yanlış anlamlar düzeltildi."
 }
