@@ -1,9 +1,9 @@
 {
- "versionCode": 91,
- "versionName": "1.60.0",
- "apk": "Satir-1.60.0.apk",
- "sha256": "3a1d30828438d15d2519bc911cb9a0d50973f622cd7f83b2b76b9f8e21bb8795",
- "size": 67288930,
+ "versionCode": 92,
+ "versionName": "1.61.0",
+ "apk": "Satir-1.61.0.apk",
+ "sha256": "0f6b0b5c833e54852b993e1ac921887ac8f48bc2a692fb3c96f619429fb5e8a4",
+ "size": 91611342,
  "date": "2026-12-29",
- "notes": "Arapça sesli okuma artık sözlükle birlikte çalışıyor: harekesiz günümüz metninde yanlış okunan kelimeler azaldı; sarf ve nahiv terimleri konusuna göre anlam alıyor."
+ "notes": "Arapça sözlük: günümüz metninde anlamı artık cümleyi okuyan küçük bir model de seçiyor (telefonda, internetsiz). Uygulama yaklaşık 24 MB büyüdü."
 }
