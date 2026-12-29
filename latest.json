@@ -1,9 +1,9 @@
 {
- "versionCode": 90,
- "versionName": "1.59.0",
- "apk": "Satir-1.59.0.apk",
- "sha256": "e2a84535cc8289bf1c5875fa33c020c0e33ccb163277aebb75136a77b9858b0b",
- "size": 67284834,
+ "versionCode": 91,
+ "versionName": "1.60.0",
+ "apk": "Satir-1.60.0.apk",
+ "sha256": "3a1d30828438d15d2519bc911cb9a0d50973f622cd7f83b2b76b9f8e21bb8795",
+ "size": 67288930,
  "date": "2026-12-29",
- "notes": "Arapça sözlük: günümüz metninde yanlış seçilen anlamlar düzeltildi; ülke, şehir ve kişi adları tanınıyor."
+ "notes": "Arapça sesli okuma artık sözlükle birlikte çalışıyor: harekesiz günümüz metninde yanlış okunan kelimeler azaldı; sarf ve nahiv terimleri konusuna göre anlam alıyor."
 }
