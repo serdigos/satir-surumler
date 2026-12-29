@@ -1,9 +1,9 @@
 {
- "versionCode": 85,
- "versionName": "1.54.0",
- "apk": "Satir-1.54.0.apk",
- "sha256": "5a6e5d4850382338ac101e67e1fa65c516aa366a6bad4f093ac58bfb9368571c",
- "size": 66715490,
+ "versionCode": 86,
+ "versionName": "1.55.0",
+ "apk": "Satir-1.55.0.apk",
+ "sha256": "19a37322e215824e68765e4240e2efaeedda1dcb2f44e104da3d7d1f6495912c",
+ "size": 66789218,
  "date": "2026-12-29",
- "notes": "- İngilizce sözlük: tıp, fen, mühendislik, bilişim, hukuk, ekonomi ve medyadan yaklaşık 1.900 yeni terim\n- Bilinen kelimelerin 200 kadar alan anlamı (reaction: tepkime, function: fonksiyon, movement: müzikte bölüm)\n- Alan anlamı yalnız cümle gerektirdiğinde öne geçer; günlük anlamlar korunur"
+ "notes": "- Arapça sözlük artık günümüz metinlerini tanıyor: haber, ders kitabı, makale gibi sayfalarda kelimenin bugünkü anlamı önce gelir (العالم dünya, الصحة sağlık, السكان nüfus). Klasik kitaplarda eski anlamlar yerinde kalır.\n- Tıp, fen, mühendislik, bilişim, hukuk, ekonomi ve medyadan yaklaşık 1.400 Arapça terim, 1.130 yabancı ad ve 300 alan anlamı eklendi.\n- Sık ve seyrek Arapça kelimeler tarandı, 430'dan fazla yanlış ilk anlam düzeltildi.\n- PDF'te satır sonunda bölünen İngilizce kelimeler birleşiyor. Etkilenen eski kitaplarda \"Metni iyileştir\" düğmesi çıkar."
 }
