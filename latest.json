@@ -1,9 +1,9 @@
 {
- "versionCode": 86,
- "versionName": "1.55.0",
- "apk": "Satir-1.55.0.apk",
- "sha256": "19a37322e215824e68765e4240e2efaeedda1dcb2f44e104da3d7d1f6495912c",
- "size": 66789218,
+ "versionCode": 87,
+ "versionName": "1.56.0",
+ "apk": "Satir-1.56.0.apk",
+ "sha256": "0fa30845a7d5c40a8c3260218b0f1c0633ee4770d89159d5bb560486bb0da52b",
+ "size": 67092322,
  "date": "2026-12-29",
- "notes": "- Arapça sözlük artık günümüz metinlerini tanıyor: haber, ders kitabı, makale gibi sayfalarda kelimenin bugünkü anlamı önce gelir (العالم dünya, الصحة sağlık, السكان nüfus). Klasik kitaplarda eski anlamlar yerinde kalır.\n- Tıp, fen, mühendislik, bilişim, hukuk, ekonomi ve medyadan yaklaşık 1.400 Arapça terim, 1.130 yabancı ad ve 300 alan anlamı eklendi.\n- Sık ve seyrek Arapça kelimeler tarandı, 430'dan fazla yanlış ilk anlam düzeltildi.\n- PDF'te satır sonunda bölünen İngilizce kelimeler birleşiyor. Etkilenen eski kitaplarda \"Metni iyileştir\" düğmesi çıkar."
+ "notes": "- Arapça sözlüğe yaklaşık 16.400 yabancı ad (kişi, yer, kuruluş) ve 1.200 yeni terim eklendi.\n- Yabancı adlar artık Arapça bir kelime sanılmıyor: ويلسون Wilson, هيلين Helen.\n- \"بشكل عام\" genel, \"المال\" para gibi sık yanlışlar düzeltildi.\n- Aynı anlam baloncukta iki kez görünmüyor."
 }
