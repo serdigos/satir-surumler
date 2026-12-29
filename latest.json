@@ -1,9 +1,9 @@
 {
- "versionCode": 81,
- "versionName": "1.51.0",
- "apk": "Satir-1.51.0.apk",
- "sha256": "d8711dd93623be4279b6af50baf40fd9598a94d0c5373559388d1825975111b3",
- "size": 65740642,
+ "versionCode": 82,
+ "versionName": "1.52.0",
+ "apk": "Satir-1.52.0.apk",
+ "sha256": "56819a1884d1a2e7b5e7432aee6b73654b10bf0873702eb54462c34bc2f6cef9",
+ "size": 66400098,
  "date": "2026-12-29",
- "notes": "- Arapça sözlük: \"onu, onları\" ekli 33 fiil artık tanınıyor (يسكنها, يناسبه, أعانه)\n- Cümleye uymayan ~250 anlam düzeltildi, 120 yeni kelime eklendi\n- سل gibi kısa emirler doğru fiile gidiyor"
+ "notes": "- İngilizce sözlük: 3.000 yeni kelime, 10.800 yeni deyim, 590 yeni anlam\n- goin', talkin' gibi konuşma yazımları tanınıyor\n- Cümleye uyan anlamı seçen model günümüz metinleriyle yeniden eğitildi"
 }
