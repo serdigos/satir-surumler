@@ -1,9 +1,9 @@
 {
- "versionCode": 93,
- "versionName": "1.62.0",
- "apk": "Satir-1.62.0.apk",
- "sha256": "18b7a17c2e08079fedc26466347c08f1dd890103ea09237f367ae69626f00f6d",
- "size": 91623630,
- "date": "2026-12-30",
- "notes": "Arapça sözlük: hiç kullanılmamış metinle sınandı; sınavda bulunan yanlış anlamlar, eksik kelimeler ve sonu ة yerine ه yazılan sayfalar düzeltildi."
+ "versionCode": 94,
+ "versionName": "1.63.0",
+ "apk": "Satir-1.63.0.apk",
+ "sha256": "60ffe7c6231ee86806d609b8ce4442f2d018606eb776aa08d0c88d0983e4d362",
+ "size": 91669149,
+ "date": "2026-12-31",
+ "notes": "Menüde yeni ekran: Kaynaklar ve lisanslar. Kullanılan 36 kaynağın sahibi, lisansı ve lisans metni internetsiz okunur."
 }
