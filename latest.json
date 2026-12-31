@@ -1,9 +1,9 @@
 {
- "versionCode": 95,
- "versionName": "1.64.0",
- "apk": "Satir-1.64.0.apk",
- "sha256": "e0d2cb0f039ddd9f5ae2ebc14fad06556628bc8a1d31e7b9a64864b867740c5f",
- "size": 91718301,
+ "versionCode": 96,
+ "versionName": "1.64.1",
+ "apk": "Satir-1.64.1.apk",
+ "sha256": "a6357aaaacd469a5d030782e3cfa4a5a24b16c90bbe5df9e6a215f0623c0b5d2",
+ "size": 91726620,
  "date": "2026-12-31",
- "notes": "Arapça sözlükte şer'î ilimlerin terimleri: hadis, fıkıh, usul, kelâm, tefsir, kıraat, siyer, tasavvuf, ferâiz ve nahiv sayfalarında kelimenin o ilimdeki anlamı öne geçer. Terim mi günlük anlam mı belirsizse baloncuk ikisini birlikte gösterir."
+ "notes": "Donmalar giderildi: taranmış kitabın sayfaları hazırlanırken, sözlük açılırken ve ses motoru değişirken ekran artık beklemez. Arapça okuyucunun yanlış \"yeni model çalışmadı\" uyarısı kalktı. Donma olursa Okuma ayarları'nın sonunda kaydı görünür."
 }
