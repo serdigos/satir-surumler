@@ -1,9 +1,9 @@
 {
- "versionCode": 94,
- "versionName": "1.63.0",
- "apk": "Satir-1.63.0.apk",
- "sha256": "60ffe7c6231ee86806d609b8ce4442f2d018606eb776aa08d0c88d0983e4d362",
- "size": 91669149,
+ "versionCode": 95,
+ "versionName": "1.64.0",
+ "apk": "Satir-1.64.0.apk",
+ "sha256": "e0d2cb0f039ddd9f5ae2ebc14fad06556628bc8a1d31e7b9a64864b867740c5f",
+ "size": 91718301,
  "date": "2026-12-31",
- "notes": "Menüde yeni ekran: Kaynaklar ve lisanslar. Kullanılan 36 kaynağın sahibi, lisansı ve lisans metni internetsiz okunur."
+ "notes": "Arapça sözlükte şer'î ilimlerin terimleri: hadis, fıkıh, usul, kelâm, tefsir, kıraat, siyer, tasavvuf, ferâiz ve nahiv sayfalarında kelimenin o ilimdeki anlamı öne geçer. Terim mi günlük anlam mı belirsizse baloncuk ikisini birlikte gösterir."
 }
