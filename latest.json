@@ -1,9 +1,9 @@
 {
- "versionCode": 97,
- "versionName": "1.65.0",
- "apk": "Satir-1.65.0.apk",
- "sha256": "dbc2e1caead4429648e5a1c1c6d19077584a6a6c119f85922165fb7d8c28b06d",
+ "versionCode": 98,
+ "versionName": "1.66.0",
+ "apk": "Satir-1.66.0.apk",
+ "sha256": "faf12144bbf873b0d6e61476317c17a5f6ab54a4b732afad37c654d5a4ae5827",
  "size": 91730716,
  "date": "2027-01-01",
- "notes": "Sesli okumada yanlış okunan Arapça kelimeler: düşen tenvin, \"en/in\" karışması, bitişik عبدالله, cidden, hicrî, Sahîh-i Müslim ve benzerleri düzeltildi. Duraksanan kelimede iki hareke modeli ve sözlük birlikte karar verir. Ek indirme yok."
+ "notes": "Arapça sesli okuma: hareke modeli cümleyi paragrafıyla birlikte görüyor; günümüz metninde kelimeler ve kelime sonları daha doğru."
 }
