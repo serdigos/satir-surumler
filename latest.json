@@ -1,9 +1,9 @@
 {
- "versionCode": 96,
- "versionName": "1.64.1",
- "apk": "Satir-1.64.1.apk",
- "sha256": "a6357aaaacd469a5d030782e3cfa4a5a24b16c90bbe5df9e6a215f0623c0b5d2",
- "size": 91726620,
- "date": "2026-12-31",
- "notes": "Donmalar giderildi: taranmış kitabın sayfaları hazırlanırken, sözlük açılırken ve ses motoru değişirken ekran artık beklemez. Arapça okuyucunun yanlış \"yeni model çalışmadı\" uyarısı kalktı. Donma olursa Okuma ayarları'nın sonunda kaydı görünür."
+ "versionCode": 97,
+ "versionName": "1.65.0",
+ "apk": "Satir-1.65.0.apk",
+ "sha256": "dbc2e1caead4429648e5a1c1c6d19077584a6a6c119f85922165fb7d8c28b06d",
+ "size": 91730716,
+ "date": "2027-01-01",
+ "notes": "Sesli okumada yanlış okunan Arapça kelimeler: düşen tenvin, \"en/in\" karışması, bitişik عبدالله, cidden, hicrî, Sahîh-i Müslim ve benzerleri düzeltildi. Duraksanan kelimede iki hareke modeli ve sözlük birlikte karar verir. Ek indirme yok."
 }
