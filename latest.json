@@ -1,9 +1,9 @@
 {
- "versionCode": 104,
- "versionName": "1.72.0",
- "apk": "Satir-1.72.0.apk",
- "sha256": "0410a3b393a192d24dfb4b7a08ca296a6fdd58fb9a28fe5144dd1be1ed452d3c",
+ "versionCode": 105,
+ "versionName": "1.72.1",
+ "apk": "Satir-1.72.1.apk",
+ "sha256": "929999eb44918efbcc3f1642b2e3f69c261c9a79effde984dc9075353b21a20d",
  "size": 94897211,
  "date": "2027-01-02",
- "notes": "- Arapça okuyucu: rakamla yazılmış yıllar ve sayılar cinsi ve harekesiyle okunur.\n- Metnin arasında kalan dipnot, cilt/sayfa ve sıra numaraları okunmaz.\n- د. ط. ت إلخ gibi kısaltmalar açılarak okunur."
+ "notes": "- 1.72.0'daki okuma yanlışı düzeltildi: طالب ve طالق gibi kelimeler kısaltma sanılıyordu.\n- Dipnot ve sıra numaraları harekeli metinde de atlanır.\n- Rakamla yazılmış yıllar ve sayılar cinsi ve harekesiyle okunur."
 }
