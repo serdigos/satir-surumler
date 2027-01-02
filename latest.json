@@ -1,9 +1,9 @@
 {
- "versionCode": 103,
- "versionName": "1.71.0",
- "apk": "Satir-1.71.0.apk",
- "sha256": "d05cc9f120fe1889b9e8fa335e45c4dc5ba3c339f6ad25d1a5c7775cb943d5a0",
- "size": 94888950,
+ "versionCode": 104,
+ "versionName": "1.72.0",
+ "apk": "Satir-1.72.0.apk",
+ "sha256": "0410a3b393a192d24dfb4b7a08ca296a6fdd58fb9a28fe5144dd1be1ed452d3c",
+ "size": 94897211,
  "date": "2027-01-02",
- "notes": "Arapça okuyucu: dizgili kitaplarda yalnız tenvini yazılmış kelimelerin (جداً، ظناً، رافضياً) şeddesi okunur; zamirin harekesi önündekine uyar."
+ "notes": "- Arapça okuyucu: rakamla yazılmış yıllar ve sayılar cinsi ve harekesiyle okunur.\n- Metnin arasında kalan dipnot, cilt/sayfa ve sıra numaraları okunmaz.\n- د. ط. ت إلخ gibi kısaltmalar açılarak okunur."
 }
