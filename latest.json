@@ -1,9 +1,9 @@
 {
- "versionCode": 101,
- "versionName": "1.69.0",
- "apk": "Satir-1.69.0.apk",
- "sha256": "c763c2d7bb2f21399093a136e39dc6924d0489efe6c960494fe8f81960b098ce",
- "size": 94880696,
+ "versionCode": 102,
+ "versionName": "1.70.0",
+ "apk": "Satir-1.70.0.apk",
+ "sha256": "3ed9c1cdd0be50d60c61ca514e22d07bc300bb56dff491f83d955d3aee0cf2b0",
+ "size": 94888950,
  "date": "2027-01-02",
- "notes": "İngilizce sözlük: kendi hazırladığınız din bilimleri çalışması eklendi (4.650 kelime, 618 öbek), yanına 1.900 tıp ve kimya terimi. Anlam sayfanın konusuna göre seçilir: din metninde council konsil, Mass ayin, consensus icmâ. Çevriyazılı Arapça adlar ve atıf kısaltmaları tanınır."
+ "notes": "Arapça okuyucu günümüz kelimelerini daha doğru okur: 1.000 biçimlik okunuş tablosu (vizâre, kudurât, Kenedâ…) ve sözlükte tek okunuşu olan kelimelerin denetimi."
 }
