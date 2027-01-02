@@ -1,9 +1,9 @@
 {
- "versionCode": 100,
- "versionName": "1.68.0",
- "apk": "Satir-1.68.0.apk",
- "sha256": "d9fd719edbeb145fac6daec656aecbb6eb0b237b9def2904f51c04c810484a52",
- "size": 93868984,
+ "versionCode": 101,
+ "versionName": "1.69.0",
+ "apk": "Satir-1.69.0.apk",
+ "sha256": "c763c2d7bb2f21399093a136e39dc6924d0489efe6c960494fe8f81960b098ce",
+ "size": 94880696,
  "date": "2027-01-02",
- "notes": "Ekran kartında yeniden eğitilen Arapça okuma modeli: kelimeler ve kelime sonları daha doğru, kelimeler birbirine bağlanarak okunur. Kurduktan sonra yeni model bir kez ayrıca iner (90 MB)."
+ "notes": "İngilizce sözlük: kendi hazırladığınız din bilimleri çalışması eklendi (4.650 kelime, 618 öbek), yanına 1.900 tıp ve kimya terimi. Anlam sayfanın konusuna göre seçilir: din metninde council konsil, Mass ayin, consensus icmâ. Çevriyazılı Arapça adlar ve atıf kısaltmaları tanınır."
 }
