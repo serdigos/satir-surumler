@@ -1,9 +1,9 @@
 {
- "versionCode": 98,
- "versionName": "1.66.0",
- "apk": "Satir-1.66.0.apk",
- "sha256": "faf12144bbf873b0d6e61476317c17a5f6ab54a4b732afad37c654d5a4ae5827",
- "size": 91730716,
- "date": "2027-01-01",
- "notes": "Arapça sesli okuma: hareke modeli cümleyi paragrafıyla birlikte görüyor; günümüz metninde kelimeler ve kelime sonları daha doğru."
+ "versionCode": 99,
+ "versionName": "1.67.0",
+ "apk": "Satir-1.67.0.apk",
+ "sha256": "22c1d5466db926a6b72467655b6aa7254269821458581185463af96a6c0021db",
+ "size": 93864888,
+ "date": "2027-01-02",
+ "notes": "Arapça sözlükte klasik sayfalarda da anlamı cümleyi okuyan model seçer; yanlış seçilen anlamların bir bölümü düzelir."
 }
